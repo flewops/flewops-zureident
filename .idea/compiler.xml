@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="integration-arquillian-test-apps-cors-angular-product" />
+        <module name="keycloak-test-helper" />
+        <module name="keycloak-saml-core-public" />
+        <module name="keycloak-saml-core" />
+        <module name="integration-arquillian-tests-base" />
+        <module name="integration-arquillian-servers-app-server-spi" />
+        <module name="keycloak-saml-adapter-core" />
+        <module name="keycloak-saml-jetty94-adapter" />
+        <module name="keycloak-tomcat-adapter-spi" />
+        <module name="keycloak-adapter-core" />
+        <module name="keycloak-admin-client-jee" />
+        <module name="integration-arquillian-test-apps-cors-database-service" />
+        <module name="keycloak-example-themes" />
+        <module name="keycloak-model-storage-services" />
+        <module name="keycloak-model-jpa" />
+        <module name="keycloak-spring-boot-adapter-core" />
+        <module name="fuse-example-cxf-jaxrs-fuse7-undertow" />
+        <module name="spring-boot-container-bundle" />
+        <module name="keycloak-test-app-profile-jee" />
+        <module name="examples-admin-client" />
+        <module name="hello-world-authz-service" />
+        <module name="authenticator-required-action-example" />
+        <module name="keycloak-model-test" />
+        <module name="keycloak-spring-boot-2-adapter" />
+        <module name="keycloak-undertow-adapter" />
+        <module name="keycloak-adapter-spi" />
+        <module name="fuse-example-customer-portal" />
+        <module name="servlet-authz-app" />
+        <module name="keycloak-jetty-adapter-spi" />
+        <module name="keycloak-config-api" />
+        <module name="keycloak-saml-tomcat-adapter-core" />
+        <module name="keycloak-jaxrs-oauth-client" />
+        <module name="keycloak-policy-enforcer" />
+        <module name="keycloak-client-registration-cli" />
+        <module name="keycloak-quarkus-integration-tests" />
+        <module name="keycloak-admin-client" />
+        <module name="integration-arquillian-testsuite-providers" />
+        <module name="keycloak-client-registration-api" />
+        <module name="keycloak-testsuite-utils" />
+        <module name="keycloak-server-spi-private" />
+        <module name="fuse-example-cxf-jaxws-fuse7-undertow" />
+        <module name="keycloak-saml-tomcat-adapter" />
+        <module name="keycloak-undertow-adapter-spi-jakarta" />
+        <module name="keycloak-guides" />
+        <module name="keycloak-saml-jakarta-servlet-filter-adapter" />
+        <module name="integration-arquillian-test-apps-dist" />
+        <module name="keycloak-undertow-adapter-spi" />
+        <module name="keycloak-core.compile-java16" />
+        <module name="db-allocator-plugin" />
+        <module name="integration-arquillian-servers-auth-server-undertow" />
+        <module name="keycloak-saml-wildfly-elytron-adapter" />
+        <module name="keycloak-tomcat-core-adapter" />
+        <module name="keycloak-saml-jetty-adapter-core" />
+        <module name="keycloak-guides-maven-plugin" />
+        <module name="keycloak-kerberos-federation" />
+        <module name="keycloak-spring-security-adapter" />
+        <module name="fuse-example-cxf-jaxrs" />
+        <module name="keycloak-servlet-filter-adapter" />
+        <module name="keycloak-saml-undertow-adapter-jakarta" />
+        <module name="integration-arquillian-testsuite-providers-deployment" />
+        <module name="keycloak-saml-wildfly-subsystem" />
+        <module name="keycloak-saml-wildfly-elytron-jakarta-adapter" />
+        <module name="keycloak-common" />
+        <module name="integration-arquillian-test-apps-servlets" />
+        <module name="keycloak-admin-cli" />
+        <module name="spring-boot-adapter-app" />
+        <module name="keycloak-crypto-default" />
+        <module name="keycloak-model-storage-private" />
+        <module name="fuse-example-camel-endpoint-fuse7-undertow" />
+        <module name="keycloak-quarkus-server-app" />
+        <module name="keycloak-jetty-core" />
+        <module name="keycloak-saml-undertow-adapter" />
+        <module name="fuse-example-external-config" />
+        <module name="keycloak-ldap-federation" />
+        <module name="js-console" />
+        <module name="keycloak-authz-policy-common" />
+        <module name="keycloak-spring-boot-starter" />
+        <module name="keycloak-saml-adapter-api-public" />
+        <module name="keycloak-js-adapter-jar" />
+        <module name="keycloak-saml-servlet-filter-adapter" />
+        <module name="keycloak-jakarta-servlet-adapter-spi" />
+        <module name="keycloak-junit5" />
+        <module name="integration-arquillian-test-apps-servlets-jakarta" />
+        <module name="keycloak-rest-admin-ui-ext" />
+        <module name="keycloak-jakarta-servlet-filter-adapter" />
+        <module name="keycloak-admin-ui" />
+        <module name="keycloak-servlet-adapter-spi" />
+        <module name="keycloak-jetty94-adapter" />
+        <module name="keycloak-util-embedded-ldap" />
+        <module name="keycloak-wildfly-subsystem" />
+        <module name="keycloak-themes" />
+        <module name="keycloak-saml-wildfly-jakarta-subsystem" />
+        <module name="integration-arquillian-util" />
+        <module name="fuse-example-camel-endpoint" />
+        <module name="keycloak-saml-adapter-core-jakarta" />
+        <module name="examples-kerberos" />
+        <module name="keycloak-model-storage" />
+        <module name="keycloak-examples-providers-rest" />
+        <module name="keycloak-account-ui" />
+        <module name="fuse-example-cxf-jaxws" />
+        <module name="keycloak-crypto-fips1402" />
+        <module name="keycloak-tomcat-adapter" />
+        <module name="fuse-example-product-portal-fuse7-undertow" />
+        <module name="keycloak-authz-client" />
+        <module name="integration-arquillian-servers-auth-server-quarkus" />
+        <module name="keycloak-model-legacy" />
+        <module name="keycloak-jboss-adapter-core" />
+        <module name="keycloak-crypto-elytron" />
+        <module name="keycloak-model-infinispan" />
+        <module name="keycloak-installed-adapter" />
+        <module name="keycloak-wildfly-elytron-oidc-adapter" />
+        <module name="servlet-policy-enforcer" />
+        <module name="fuse-example-keycloak-features" />
+        <module name="keycloak-examples-ldap" />
+        <module name="fuse-example-product-portal" />
+        <module name="keycloak-server-spi" />
+        <module name="saml-servlet-filter" />
+        <module name="keycloak-undertow-adapter-jakarta" />
+      </profile>
+      <profile name="Annotation profile for Keycloak" enabled="true">
+        <sourceOutputDir name="../generated-sources/annotations" />
+        <sourceTestOutputDir name="../generated-test-sources/test-annotations" />
+        <module name="keycloak-sssd-federation.main" />
+        <module name="keycloak-core.main" />
+        <module name="keycloak-sssd-federation.test" />
+        <module name="keycloak-core.test" />
+      </profile>
+      <profile name="Annotation profile for keycloak-quarkus-server-deployment" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/io/quarkus/quarkus-extension-processor/3.8.3/quarkus-extension-processor-3.8.3.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jboss/jdeparser/jdeparser/2.0.3.Final/jdeparser-2.0.3.Final.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jsoup/jsoup/1.15.3/jsoup-1.15.3.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/javaparser/javaparser-core/3.25.8/javaparser-core-3.25.8.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/fasterxml/jackson/core/jackson-databind/2.16.1/jackson-databind-2.16.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/fasterxml/jackson/core/jackson-annotations/2.16.1/jackson-annotations-2.16.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/fasterxml/jackson/core/jackson-core/2.16.1/jackson-core-2.16.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/quarkus/quarkus-bootstrap-app-model/3.8.3/quarkus-bootstrap-app-model-3.8.3.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/junit/jupiter/junit-jupiter/5.10.1/junit-jupiter-5.10.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/junit/jupiter/junit-jupiter-api/5.10.1/junit-jupiter-api-5.10.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/junit/platform/junit-platform-commons/1.10.1/junit-platform-commons-1.10.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/junit/jupiter/junit-jupiter-params/5.10.1/junit-jupiter-params-5.10.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/junit/jupiter/junit-jupiter-engine/5.10.1/junit-jupiter-engine-5.10.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/junit/platform/junit-platform-engine/1.10.1/junit-platform-engine-1.10.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/asciidoctor/asciidoctorj/2.5.11/asciidoctorj-2.5.11.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/asciidoctor/asciidoctorj-api/2.5.11/asciidoctorj-api-2.5.11.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jruby/jruby/9.4.5.0/jruby-9.4.5.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jruby/jruby-base/9.4.5.0/jruby-base-9.4.5.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/ow2/asm/asm/9.2/asm-9.2.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/ow2/asm/asm-commons/9.2/asm-commons-9.2.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/ow2/asm/asm-tree/9.2/asm-tree-9.2.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/ow2/asm/asm-analysis/9.2/asm-analysis-9.2.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/ow2/asm/asm-util/9.2/asm-util-9.2.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/jnr/jnr-netdb/1.2.0/jnr-netdb-1.2.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/jnr/jnr-enxio/0.32.16/jnr-enxio-0.32.16.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/jnr/jnr-constants/0.10.4/jnr-constants-0.10.4.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/jnr/jnr-unixsocket/0.38.21/jnr-unixsocket-0.38.21.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/jnr/jnr-posix/3.1.18/jnr-posix-3.1.18.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/jnr/jnr-ffi/2.2.15/jnr-ffi-2.2.15.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/jnr/jffi/1.3.12/jffi-1.3.12.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/jnr/jffi/1.3.12/jffi-1.3.12-native.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/jnr/jnr-a64asm/1.0.0/jnr-a64asm-1.0.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/jnr/jnr-x86asm/1.0.2/jnr-x86asm-1.0.2.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jruby/joni/joni/2.2.1/joni-2.2.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jruby/jcodings/jcodings/1.0.58/jcodings-1.0.58.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jruby/dirgra/0.3/dirgra-0.3.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/headius/invokebinder/1.13/invokebinder-1.13.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/headius/options/1.6/options-1.6.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jruby/jzlib/1.1.5/jzlib-1.1.5.jar" />
+          <entry name="$MAVEN_REPOSITORY$/joda-time/joda-time/2.12.5/joda-time-2.12.5.jar" />
+          <entry name="$MAVEN_REPOSITORY$/me/qmx/jitescript/jitescript/0.4.1/jitescript-0.4.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/headius/backport9/1.13/backport9-1.13.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jruby/jruby-stdlib/9.4.5.0/jruby-stdlib-9.4.5.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/beust/jcommander/1.82/jcommander-1.82.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jboss/logmanager/jboss-logmanager/3.0.4.Final/jboss-logmanager-3.0.4.Final.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jboss/logging/jboss-logging/3.5.3.Final/jboss-logging-3.5.3.Final.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/smallrye/common/smallrye-common-constraint/2.2.0/smallrye-common-constraint-2.2.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/smallrye/common/smallrye-common-cpu/2.2.0/smallrye-common-cpu-2.2.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/smallrye/common/smallrye-common-expression/2.2.0/smallrye-common-expression-2.2.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/smallrye/common/smallrye-common-function/2.2.0/smallrye-common-function-2.2.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/smallrye/common/smallrye-common-net/2.2.0/smallrye-common-net-2.2.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/smallrye/common/smallrye-common-os/2.2.0/smallrye-common-os-2.2.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/smallrye/common/smallrye-common-ref/2.2.0/smallrye-common-ref-2.2.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/jakarta/json/jakarta.json-api/2.1.3/jakarta.json-api-2.1.3.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/eclipse/parsson/parsson/1.1.5/parsson-1.1.5.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/quarkus/quarkus-bom/3.8.3/quarkus-bom-3.8.3.pom" />
+        </processorPath>
+        <module name="keycloak-quarkus-server-deployment" />
+      </profile>
+      <profile name="Annotation profile for keycloak-quarkus-server" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/io/quarkus/quarkus-extension-processor/3.8.3/quarkus-extension-processor-3.8.3.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jboss/jdeparser/jdeparser/2.0.3.Final/jdeparser-2.0.3.Final.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jsoup/jsoup/1.15.3/jsoup-1.15.3.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/javaparser/javaparser-core/3.25.8/javaparser-core-3.25.8.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/fasterxml/jackson/core/jackson-databind/2.16.1/jackson-databind-2.16.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/fasterxml/jackson/core/jackson-annotations/2.16.1/jackson-annotations-2.16.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/fasterxml/jackson/core/jackson-core/2.16.1/jackson-core-2.16.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/quarkus/quarkus-bootstrap-app-model/3.8.3/quarkus-bootstrap-app-model-3.8.3.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/junit/jupiter/junit-jupiter/5.10.1/junit-jupiter-5.10.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/junit/jupiter/junit-jupiter-api/5.10.1/junit-jupiter-api-5.10.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/junit/platform/junit-platform-commons/1.10.1/junit-platform-commons-1.10.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/junit/jupiter/junit-jupiter-params/5.10.1/junit-jupiter-params-5.10.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/junit/jupiter/junit-jupiter-engine/5.10.1/junit-jupiter-engine-5.10.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/junit/platform/junit-platform-engine/1.10.1/junit-platform-engine-1.10.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/asciidoctor/asciidoctorj/2.5.11/asciidoctorj-2.5.11.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/asciidoctor/asciidoctorj-api/2.5.11/asciidoctorj-api-2.5.11.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jruby/jruby/9.4.5.0/jruby-9.4.5.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jruby/jruby-base/9.4.5.0/jruby-base-9.4.5.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/ow2/asm/asm/9.2/asm-9.2.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/ow2/asm/asm-commons/9.2/asm-commons-9.2.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/ow2/asm/asm-tree/9.2/asm-tree-9.2.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/ow2/asm/asm-analysis/9.2/asm-analysis-9.2.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/ow2/asm/asm-util/9.2/asm-util-9.2.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/jnr/jnr-netdb/1.2.0/jnr-netdb-1.2.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/jnr/jnr-enxio/0.32.16/jnr-enxio-0.32.16.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/jnr/jnr-constants/0.10.4/jnr-constants-0.10.4.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/jnr/jnr-unixsocket/0.38.21/jnr-unixsocket-0.38.21.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/jnr/jnr-posix/3.1.18/jnr-posix-3.1.18.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/jnr/jnr-ffi/2.2.15/jnr-ffi-2.2.15.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/jnr/jffi/1.3.12/jffi-1.3.12.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/jnr/jffi/1.3.12/jffi-1.3.12-native.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/jnr/jnr-a64asm/1.0.0/jnr-a64asm-1.0.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/github/jnr/jnr-x86asm/1.0.2/jnr-x86asm-1.0.2.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jruby/joni/joni/2.2.1/joni-2.2.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jruby/jcodings/jcodings/1.0.58/jcodings-1.0.58.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jruby/dirgra/0.3/dirgra-0.3.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/headius/invokebinder/1.13/invokebinder-1.13.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/headius/options/1.6/options-1.6.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jruby/jzlib/1.1.5/jzlib-1.1.5.jar" />
+          <entry name="$MAVEN_REPOSITORY$/joda-time/joda-time/2.12.5/joda-time-2.12.5.jar" />
+          <entry name="$MAVEN_REPOSITORY$/me/qmx/jitescript/jitescript/0.4.1/jitescript-0.4.1.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/headius/backport9/1.13/backport9-1.13.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jruby/jruby-stdlib/9.4.5.0/jruby-stdlib-9.4.5.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/com/beust/jcommander/1.82/jcommander-1.82.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jboss/logmanager/jboss-logmanager/3.0.4.Final/jboss-logmanager-3.0.4.Final.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/jboss/logging/jboss-logging/3.5.3.Final/jboss-logging-3.5.3.Final.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/smallrye/common/smallrye-common-constraint/2.2.0/smallrye-common-constraint-2.2.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/smallrye/common/smallrye-common-cpu/2.2.0/smallrye-common-cpu-2.2.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/smallrye/common/smallrye-common-expression/2.2.0/smallrye-common-expression-2.2.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/smallrye/common/smallrye-common-function/2.2.0/smallrye-common-function-2.2.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/smallrye/common/smallrye-common-net/2.2.0/smallrye-common-net-2.2.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/smallrye/common/smallrye-common-os/2.2.0/smallrye-common-os-2.2.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/smallrye/common/smallrye-common-ref/2.2.0/smallrye-common-ref-2.2.0.jar" />
+          <entry name="$MAVEN_REPOSITORY$/jakarta/json/jakarta.json-api/2.1.3/jakarta.json-api-2.1.3.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/eclipse/parsson/parsson/1.1.5/parsson-1.1.5.jar" />
+          <entry name="$MAVEN_REPOSITORY$/io/quarkus/quarkus-bom/3.8.3/quarkus-bom-3.8.3.pom" />
+        </processorPath>
+        <module name="keycloak-quarkus-server" />
+      </profile>
+      <profile name="Annotation profile for keycloak-services" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <option name="generatedTranslationFilesPath" value="$PROJECT_DIR$/keycloak/services/target/generated-translation-files" />
+        <module name="keycloak-services" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="keycloak-parent" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="authenticator-required-action-example" options="-Xlint:unchecked" />
+      <module name="db-allocator-plugin" options="-Xlint:unchecked" />
+      <module name="examples-admin-client" options="-Xlint:unchecked" />
+      <module name="examples-kerberos" options="-Xlint:unchecked" />
+      <module name="fuse-example-camel-endpoint" options="-Xlint:unchecked" />
+      <module name="fuse-example-camel-endpoint-fuse7-undertow" options="-Xlint:unchecked" />
+      <module name="fuse-example-customer-portal" options="-Xlint:unchecked" />
+      <module name="fuse-example-cxf-jaxrs" options="-Xlint:unchecked" />
+      <module name="fuse-example-cxf-jaxrs-fuse7-undertow" options="-Xlint:unchecked" />
+      <module name="fuse-example-cxf-jaxws" options="-Xlint:unchecked" />
+      <module name="fuse-example-cxf-jaxws-fuse7-undertow" options="-Xlint:unchecked" />
+      <module name="fuse-example-external-config" options="-Xlint:unchecked" />
+      <module name="fuse-example-keycloak-features" options="-Xlint:unchecked" />
+      <module name="fuse-example-product-portal" options="-Xlint:unchecked" />
+      <module name="fuse-example-product-portal-fuse7-undertow" options="-Xlint:unchecked" />
+      <module name="hello-world-authz-service" options="-Xlint:unchecked" />
+      <module name="integration-arquillian-servers-app-server-spi" options="-Xlint:unchecked" />
+      <module name="integration-arquillian-servers-auth-server-quarkus" options="-Xlint:unchecked" />
+      <module name="integration-arquillian-servers-auth-server-undertow" options="-Xlint:unchecked" />
+      <module name="integration-arquillian-test-apps-cors-angular-product" options="-Xlint:unchecked" />
+      <module name="integration-arquillian-test-apps-cors-database-service" options="-Xlint:unchecked" />
+      <module name="integration-arquillian-test-apps-dist" options="-Xlint:unchecked" />
+      <module name="integration-arquillian-test-apps-servlets" options="-Xlint:unchecked" />
+      <module name="integration-arquillian-test-apps-servlets-jakarta" options="-Xlint:unchecked" />
+      <module name="integration-arquillian-tests-base" options="-Xlint:unchecked" />
+      <module name="integration-arquillian-testsuite-providers" options="-Xlint:unchecked" />
+      <module name="integration-arquillian-testsuite-providers-deployment" options="-Xlint:unchecked" />
+      <module name="integration-arquillian-util" options="-Xlint:unchecked" />
+      <module name="js-console" options="-Xlint:unchecked" />
+      <module name="keycloak-account-ui" options="-Xlint:unchecked" />
+      <module name="keycloak-adapter-core" options="-Xlint:unchecked" />
+      <module name="keycloak-adapter-spi" options="-Xlint:unchecked" />
+      <module name="keycloak-admin-cli" options="-Xlint:unchecked" />
+      <module name="keycloak-admin-client" options="-Xlint:unchecked" />
+      <module name="keycloak-admin-client-jee" options="-Xlint:unchecked" />
+      <module name="keycloak-admin-ui" options="-Xlint:unchecked" />
+      <module name="keycloak-authz-client" options="-Xlint:unchecked" />
+      <module name="keycloak-authz-policy-common" options="-Xlint:unchecked" />
+      <module name="keycloak-client-registration-api" options="-Xlint:unchecked" />
+      <module name="keycloak-client-registration-cli" options="-Xlint:unchecked" />
+      <module name="keycloak-common" options="-Xlint:unchecked" />
+      <module name="keycloak-config-api" options="-Xlint:unchecked" />
+      <module name="keycloak-core" options="-Xlint:unchecked" />
+      <module name="keycloak-core.compile-java16" options="-Xlint:unchecked" />
+      <module name="keycloak-core.main" options="-Xlint:unchecked" />
+      <module name="keycloak-core.test" options="-Xlint:unchecked" />
+      <module name="keycloak-crypto-default" options="-Xlint:unchecked" />
+      <module name="keycloak-crypto-elytron" options="-Xlint:unchecked" />
+      <module name="keycloak-crypto-fips1402" options="-Xlint:unchecked" />
+      <module name="keycloak-example-themes" options="-Xlint:unchecked" />
+      <module name="keycloak-examples-ldap" options="-Xlint:unchecked" />
+      <module name="keycloak-examples-providers-rest" options="-Xlint:unchecked" />
+      <module name="keycloak-guides" options="-Xlint:unchecked" />
+      <module name="keycloak-guides-maven-plugin" options="-Xlint:unchecked" />
+      <module name="keycloak-installed-adapter" options="-Xlint:unchecked" />
+      <module name="keycloak-jakarta-servlet-adapter-spi" options="-Xlint:unchecked" />
+      <module name="keycloak-jakarta-servlet-filter-adapter" options="-Xlint:unchecked" />
+      <module name="keycloak-jaxrs-oauth-client" options="-Xlint:unchecked" />
+      <module name="keycloak-jboss-adapter-core" options="-Xlint:unchecked" />
+      <module name="keycloak-jetty-adapter-spi" options="-Xlint:unchecked" />
+      <module name="keycloak-jetty-core" options="-Xlint:unchecked" />
+      <module name="keycloak-jetty94-adapter" options="-Xlint:unchecked" />
+      <module name="keycloak-js-adapter-jar" options="-Xlint:unchecked" />
+      <module name="keycloak-junit5" options="-Xlint:unchecked" />
+      <module name="keycloak-kerberos-federation" options="-Xlint:unchecked" />
+      <module name="keycloak-ldap-federation" options="-Xlint:unchecked" />
+      <module name="keycloak-model-infinispan" options="-Xlint:unchecked" />
+      <module name="keycloak-model-jpa" options="-Xlint:unchecked" />
+      <module name="keycloak-model-legacy" options="-Xlint:unchecked" />
+      <module name="keycloak-model-storage" options="-Xlint:unchecked" />
+      <module name="keycloak-model-storage-private" options="-Xlint:unchecked" />
+      <module name="keycloak-model-storage-services" options="-Xlint:unchecked" />
+      <module name="keycloak-model-test" options="-Xlint:unchecked" />
+      <module name="keycloak-policy-enforcer" options="-Xlint:unchecked" />
+      <module name="keycloak-quarkus-integration-tests" options="-Xlint:unchecked" />
+      <module name="keycloak-quarkus-server" options="-Xlint:unchecked" />
+      <module name="keycloak-quarkus-server-app" options="-Xlint:unchecked" />
+      <module name="keycloak-quarkus-server-deployment" options="-Xlint:unchecked" />
+      <module name="keycloak-rest-admin-ui-ext" options="-Xlint:unchecked" />
+      <module name="keycloak-saml-adapter-api-public" options="-Xlint:unchecked" />
+      <module name="keycloak-saml-adapter-core" options="-Xlint:unchecked" />
+      <module name="keycloak-saml-adapter-core-jakarta" options="-Xlint:unchecked" />
+      <module name="keycloak-saml-core" options="-Xlint:unchecked" />
+      <module name="keycloak-saml-core-public" options="-Xlint:unchecked" />
+      <module name="keycloak-saml-jakarta-servlet-filter-adapter" options="-Xlint:unchecked" />
+      <module name="keycloak-saml-jetty-adapter-core" options="-Xlint:unchecked" />
+      <module name="keycloak-saml-jetty94-adapter" options="-Xlint:unchecked" />
+      <module name="keycloak-saml-servlet-filter-adapter" options="-Xlint:unchecked" />
+      <module name="keycloak-saml-tomcat-adapter" options="-Xlint:unchecked" />
+      <module name="keycloak-saml-tomcat-adapter-core" options="-Xlint:unchecked" />
+      <module name="keycloak-saml-undertow-adapter" options="-Xlint:unchecked" />
+      <module name="keycloak-saml-undertow-adapter-jakarta" options="-Xlint:unchecked" />
+      <module name="keycloak-saml-wildfly-elytron-adapter" options="-Xlint:unchecked" />
+      <module name="keycloak-saml-wildfly-elytron-jakarta-adapter" options="-Xlint:unchecked" />
+      <module name="keycloak-saml-wildfly-jakarta-subsystem" options="-Xlint:unchecked" />
+      <module name="keycloak-saml-wildfly-subsystem" options="-Xlint:unchecked" />
+      <module name="keycloak-server-spi" options="-Xlint:unchecked" />
+      <module name="keycloak-server-spi-private" options="-Xlint:unchecked" />
+      <module name="keycloak-services" options="-Xlint:unchecked -AgeneratedTranslationFilesPath=$PROJECT_DIR$/keycloak/services/target/generated-translation-files" />
+      <module name="keycloak-servlet-adapter-spi" options="-Xlint:unchecked" />
+      <module name="keycloak-servlet-filter-adapter" options="-Xlint:unchecked" />
+      <module name="keycloak-spring-boot-2-adapter" options="-Xlint:unchecked" />
+      <module name="keycloak-spring-boot-adapter-core" options="-Xlint:unchecked" />
+      <module name="keycloak-spring-boot-starter" options="-Xlint:unchecked" />
+      <module name="keycloak-spring-security-adapter" options="-Xlint:unchecked" />
+      <module name="keycloak-sssd-federation" options="-Xlint:unchecked" />
+      <module name="keycloak-sssd-federation.main" options="-Xlint:unchecked" />
+      <module name="keycloak-sssd-federation.test" options="-Xlint:unchecked" />
+      <module name="keycloak-test-app-profile-jee" options="-Xlint:unchecked" />
+      <module name="keycloak-test-helper" options="-Xlint:unchecked" />
+      <module name="keycloak-testsuite-utils" options="-Xlint:unchecked" />
+      <module name="keycloak-themes" options="-Xlint:unchecked" />
+      <module name="keycloak-tomcat-adapter" options="-Xlint:unchecked" />
+      <module name="keycloak-tomcat-adapter-spi" options="-Xlint:unchecked" />
+      <module name="keycloak-tomcat-core-adapter" options="-Xlint:unchecked" />
+      <module name="keycloak-undertow-adapter" options="-Xlint:unchecked" />
+      <module name="keycloak-undertow-adapter-jakarta" options="-Xlint:unchecked" />
+      <module name="keycloak-undertow-adapter-spi" options="-Xlint:unchecked" />
+      <module name="keycloak-undertow-adapter-spi-jakarta" options="-Xlint:unchecked" />
+      <module name="keycloak-util-embedded-ldap" options="-Xlint:unchecked" />
+      <module name="keycloak-wildfly-elytron-oidc-adapter" options="-Xlint:unchecked" />
+      <module name="keycloak-wildfly-subsystem" options="-Xlint:unchecked" />
+      <module name="saml-servlet-filter" options="-Xlint:unchecked" />
+      <module name="servlet-authz-app" options="-Xlint:unchecked" />
+      <module name="servlet-policy-enforcer" options="-Xlint:unchecked" />
+      <module name="spring-boot-adapter-app" options="-Xlint:unchecked" />
+      <module name="spring-boot-container-bundle" options="-Xlint:unchecked" />
+    </option>
+  </component>
+</project>
